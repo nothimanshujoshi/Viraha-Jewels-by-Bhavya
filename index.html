@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virāha Jewels | Affordable Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            ⚡ 2-HOUR DELIVERY IN DELHI ⚡ | COD AVAILABLE | SHIPS WORLDWIDE | 10% OFF ON FIRST ORDER
+        </marquee>
+    </div>
+
+    <a href="https://wa.me/" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div id="newsletter-popup" class="popup-overlay">
+        <div class="popup-box">
+            <button class="close-btn" onclick="closePopup()"><i class="fas fa-times"></i></button>
+            <div class="popup-image">
+                <img src="https://images.pexels.com/photos/32392679/pexels-photo-32392679.jpeg?w=500&q=80" alt="Jewelry Offer">
+            </div>
+            <div class="popup-content">
+                <h2>Get 10% OFF</h2>
+                <p>Join the Virāha family! Subscribe for exclusive offers, styling tips, and new arrivals.</p>
+                <form onsubmit="event.preventDefault(); closePopup();">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary w-100">UNLOCK OFFER</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+            
+            <a href="#" class="logo">VIRĀHA JEWELS</a>
+            
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#categories">Earrings</a></li>
+                    <li><a href="#categories">Necklaces</a></li>
+                    <li><a href="#categories">Rings</a></li>
+                    <li><a href="#categories">Bridal</a></li>
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="far fa-heart"></i></a>
+                <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count">2</span></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <h3>Menu</h3>
+            <button onclick="toggleMenu()"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#shop" onclick="toggleMenu()">Shop All</a></li>
+            <li><a href="#categories" onclick="toggleMenu()">Earrings</a></li>
+            <li><a href="#categories" onclick="toggleMenu()">Necklaces</a></li>
+            <li><a href="#categories" onclick="toggleMenu()">Rings</a></li>
+            <li><a href="#categories" onclick="toggleMenu()">Bridal Jewellery</a></li>
+            <li><a href="#new-arrivals" onclick="toggleMenu()">New Arrivals</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="https://images.pexels.com/photos/34444213/pexels-photo-34444213.jpeg?w=1800&q=80" alt="Model wearing Viraha Jewels">
+            </div>
+            <div class="hero-content fade-in-up">
+                <span class="subtitle">The Wedding Edit</span>
+                <h1>Jewellery That Feels Like Love</h1>
+                <p>Affordable luxury designed to make every moment special. Crafted with premium brass for the modern Indian woman.</p>
+                <a href="#shop" class="btn btn-primary">SHOP THE COLLECTION</a>
+                
+                <div class="trust-row">
+                    <span><i class="fas fa-box"></i> COD Available</span>
+                    <span><i class="fas fa-plane"></i> Ships Worldwide</span>
+                    <span><i class="fas fa-bolt"></i> 2-Hr Delivery Delhi</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="section container">
+            <div class="section-header text-center">
+                <h2>Curated For You</h2>
+                <p>Explore our most loved categories</p>
+            </div>
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&q=80" alt="Earrings">
+                    </div>
+                    <h3>Earrings <i class="fas fa-arrow-right"></i></h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=600&q=80" alt="Necklaces">
+                    </div>
+                    <h3>Necklaces <i class="fas fa-arrow-right"></i></h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.pexels.com/photos/30721023/pexels-photo-30721023.jpeg?w=600&q=80" alt="Rings">
+                    </div>
+                    <h3>Rings <i class="fas fa-arrow-right"></i></h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.pexels.com/photos/32479490/pexels-photo-32479490.jpeg?w=600&q=80" alt="Bracelets">
+                    </div>
+                    <h3>Bracelets <i class="fas fa-arrow-right"></i></h3>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.pexels.com/photos/30809484/pexels-photo-30809484.jpeg?w=600&q=80" alt="Bridal">
+                    </div>
+                    <h3>Bridal <i class="fas fa-arrow-right"></i></h3>
+                </a>
+            </div>
+        </section>
+
+        <section id="shop" class="section container bg-blush">
+            <div class="section-header">
+                <h2>Bestsellers</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="badge">Bestseller</div>
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/12452943/pexels-photo-12452943.jpeg?w=600&q=80" alt="Rose Gold Hoops" class="primary-img">
+                        <img src="https://images.pexels.com/photos/12452944/pexels-photo-12452944.jpeg?w=600&q=80" alt="Hover view" class="secondary-img">
+                        <button class="btn quick-add">Quick Add +</button>
+                    </div>
+                    <div class="product-info">
+                        <a href="#product-page" class="product-title">Rose Gold Floral Hoops</a>
+                        <div class="product-price">₹1,299 <span class="old-price">₹1,999</span></div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/33342835/pexels-photo-33342835.jpeg?w=600&q=80" alt="Pearl Drop Choker" class="primary-img">
+                        <img src="https://images.pexels.com/photos/33342840/pexels-photo-33342840.jpeg?w=600&q=80" alt="Hover view" class="secondary-img">
+                        <button class="btn quick-add">Quick Add +</button>
+                    </div>
+                    <div class="product-info">
+                        <a href="#product-page" class="product-title">Kundan Pearl Drop Choker</a>
+                        <div class="product-price">₹2,499</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/29495763/pexels-photo-29495763.jpeg?w=600&q=80" alt="Emerald Ring" class="primary-img">
+                        <img src="https://images.pexels.com/photos/29495765/pexels-photo-29495765.jpeg?w=600&q=80" alt="Hover view" class="secondary-img">
+                        <button class="btn quick-add">Quick Add +</button>
+                    </div>
+                    <div class="product-info">
+                        <a href="#product-page" class="product-title">Emerald Solitaire Ring</a>
+                        <div class="product-price">₹1,899</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="badge new">New</div>
+                    <div class="product-img">
+                        <img src="https://images.pexels.com/photos/8165654/pexels-photo-8165654.jpeg?w=600&q=80" alt="Chain Bracelet" class="primary-img">
+                        <img src="https://images.pexels.com/photos/8165657/pexels-photo-8165657.jpeg?w=600&q=80" alt="Hover view" class="secondary-img">
+                        <button class="btn quick-add">Quick Add +</button>
+                    </div>
+                    <div class="product-info">
+                        <a href="#product-page" class="product-title">Layered Chain Bracelet</a>
+                        <div class="product-price">₹999</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="express-banner">
+            <div class="container text-center">
+                <h2>Need it for a party tonight? 🚀</h2>
+                <p>Delhi customers get assured delivery within <strong>2 Hours</strong> on all prepaid orders.</p>
+                <a href="#" class="btn btn-secondary">Shop Delhi Express</a>
+            </div>
+        </section>
+
+        <section id="product-page" class="section container">
+            <div class="product-layout">
+                <div class="product-gallery">
+                    <div class="main-image-box">
+                        <img id="main-product-img" src="https://images.pexels.com/photos/19784810/pexels-photo-19784810.jpeg?w=800&q=80" alt="Main Product">
+                    </div>
+                    <div class="thumbnails">
+                        <img src="https://images.pexels.com/photos/19784812/pexels-photo-19784812.jpeg?w=200&q=80" class="thumb active" onclick="changeImage(this)">
+                        <img src="https://images.pexels.com/photos/19784810/pexels-photo-19784810.jpeg?w=200&q=80" class="thumb" onclick="changeImage(this)">
+                        <img src="https://images.pexels.com/photos/19784809/pexels-photo-19784809.jpeg?w=200&q=80" class="thumb" onclick="changeImage(this)">
+                        <img src="https://images.pexels.com/photos/19784809/pexels-photo-19784809.jpeg?w=200&q=80" class="thumb" onclick="changeImage(this)">
+                    </div>
+                </div>
+
+                <div class="product-details">
+                    <div class="breadcrumbs">Home / Earrings / <span>Rose Gold Floral Hoops</span></div>
+                    <h1 class="p-title">Rose Gold Floral Hoops</h1>
+                    
+                    <div class="reviews-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> <span>(128 Reviews)</span>
+                    </div>
+
+                    <div class="p-price">₹1,299 <span class="old-price">₹1,999</span> <span class="save-tag">Save 35%</span></div>
+                    
+                    <p class="p-desc">Handcrafted delicate brass hoops finished in premium 18k rose gold plating. Exceptionally lightweight, elegant, and perfect for your everyday luxury or an Instagram-worthy brunch.</p>
+                    
+                    <div class="trust-box">
+                        <div class="trust-item"><i class="fas fa-check-circle"></i> COD Available</div>
+                        <div class="trust-item"><i class="fas fa-shipping-fast"></i> 2-Hour Delivery Delhi ⚡</div>
+                        <div class="trust-item"><i class="fas fa-undo"></i> 7-Day Easy Returns</div>
+                    </div>
+
+                    <div class="cart-actions">
+                        <div class="qty-selector">
+                            <button onclick="updateQty(-1)">-</button>
+                            <input type="text" id="qty" value="1" readonly>
+                            <button onclick="updateQty(1)">+</button>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn">ADD TO CART</button>
+                        <button class="btn btn-secondary buy-now-btn">BUY IT NOW</button>
+                    </div>
+
+                    <div class="accordions">
+                        <div class="accordion-item active">
+                            <div class="accordion-header" onclick="toggleAccordion(this)">Product Details <i class="fas fa-plus"></i></div>
+                            <div class="accordion-body">
+                                <ul>
+                                    <li><strong>Material:</strong> Premium Brass</li>
+                                    <li><strong>Plating:</strong> 18k Rose Gold</li>
+                                    <li><strong>Weight:</strong> 15g (Ultra Lightweight)</li>
+                                    <li>Anti-tarnish & Hypoallergenic</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(this)">Shipping & Delivery <i class="fas fa-plus"></i></div>
+                            <div class="accordion-body">
+                                <p>Standard shipping takes 3-5 business days across India. Delhi NCR customers are eligible for 2-hour express delivery at checkout.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <div class="accordion-header" onclick="toggleAccordion(this)">Returns Policy <i class="fas fa-plus"></i></div>
+                            <div class="accordion-body">
+                                <p>We offer a hassle-free 7-day return policy for items in their original, unworn condition with tags attached.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mobile-sticky-bar">
+                <div class="price-info">
+                    <span class="sm-title">Rose Gold Hoops</span>
+                    <span class="sm-price">₹1,299</span>
+                </div>
+                <button class="btn btn-primary">ADD TO CART</button>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-header text-center">
+                <h2>Why Virāha?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-gem"></i></div>
+                    <h4>Affordable Luxury</h4>
+                    <p>Premium designs without the premium price tag.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-leaf"></i></div>
+                    <h4>Skin Friendly</h4>
+                    <p>Hypoallergenic materials safe for sensitive skin.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-feather-alt"></i></div>
+                    <h4>Lightweight</h4>
+                    <p>Wear them all day without any discomfort.</p>
+                </div>
+                <div class="feature-box">
+                    <div class="icon"><i class="fas fa-gift"></i></div>
+                    <h4>Perfect for Gifting</h4>
+                    <p>Comes in beautiful, Instagram-ready packaging.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container-fluid pt-0">
+            <div class="section-header text-center">
+                <h2>As Seen on Instagram</h2>
+                <p>@virahajewels</p>
+            </div>
+            <div class="ig-gallery">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="IG 1">
+                <img src="https://images.pexels.com/photos/8165657/pexels-photo-8165657.jpeg?w=400&q=80" alt="IG 2">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=80" alt="IG 3">
+                <img src="https://images.pexels.com/photos/12452943/pexels-photo-12452943.jpeg?w=400&q=80" alt="IG 4">
+                <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400&q=80" alt="IG 5">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="IG 6">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>VIRĀHA JEWELS</h3>
+                <p>Curating affordable luxury for the modern Indian woman. Romantic, feminine, and fiercely elegant.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Jewellery</a></li>
+                    <li><a href="#">Earrings</a></li>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bridal Sets</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h4>Stay in the Loop</h4>
+                <p>Get 10% off your first purchase!</p>
+                <form class="nl-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Virāha Jewels. All rights reserved.</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 40) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('active');
+        }
+
+        // Popup Logic
+        setTimeout(() => {
+            document.getElementById('newsletter-popup').classList.add('active');
+        }, 5000);
+
+        function closePopup() {
+            document.getElementById('newsletter-popup').classList.remove('active');
+        }
+
+        // Product Gallery Image Swap
+        function changeImage(element) {
+            document.getElementById('main-product-img').src = element.src;
+            document.querySelectorAll('.thumb').forEach(img => img.classList.remove('active'));
+            element.classList.add('active');
+        }
+
+        // Quantity Selector
+        function updateQty(change) {
+            const input = document.getElementById('qty');
+            let val = parseInt(input.value) + change;
+            if (val >= 1) input.value = val;
+        }
+
+        // Accordion Logic
+        function toggleAccordion(element) {
+            const item = element.parentElement;
+            const icon = element.querySelector('i');
+            
+            if (item.classList.contains('active')) {
+                item.classList.remove('active');
+                icon.className = 'fas fa-plus';
+            } else {
+                // Close others
+                document.querySelectorAll('.accordion-item').forEach(acc => {
+                    acc.classList.remove('active');
+                    acc.querySelector('i').className = 'fas fa-plus';
+                });
+                item.classList.add('active');
+                icon.className = 'fas fa-minus';
+            }
+        }
+    </script>
+</body>
+</html>
